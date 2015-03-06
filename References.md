@@ -4,4 +4,4 @@
 
 3. Look at the Pelagios Project <http://pelagios-project.blogspot.co.uk/> and especially their Cookbook (under the "Contribute" link on their website) for more ideas of how the SNAP Scenario 5 open annotations might work.
 
-4. Sparql query test page: <https://snap.dighum.kcl.ac.uk/query/> feel free to play with this if you're trying to learn Sparql. (If you've done SQL before it won't be d
+4. Sparql query test page: <https://snap.dighum.kcl.ac.uk/query/> feel free to play with this if you're trying to learn Sparql. (If you've done SQL before it won't be hard)
