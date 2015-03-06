@@ -20,4 +20,5 @@
 
 ## HowTos
 
+* http://www.wikihow.com/Install-Ubuntu-on-VirtualBox
 * http://navet.ics.hawaii.edu/~casanova/VirtualBoxUbuntuHowTo.html
