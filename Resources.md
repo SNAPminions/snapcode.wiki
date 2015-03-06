@@ -38,4 +38,7 @@
 
 ### Open SNAP Django files in Django
 
-* ...
+* go to /var/www/html and create directory snap (`mkdir snap`)
+* clone the [`sparqlquery`](https://github.com/SNAPminions/snapcode/tree/master/django/root/sparqlquery) directory into `snap`
+* use `ifconfig` to find your "web adr" (e.g. `127.0.0.1`)
+* visit http://127.0.0.1/snap in your browser, and you will see the SNAP sparql interface(?)
