@@ -18,3 +18,6 @@
 *     SPARQL Public Endpoint: https://snap.dighum.kcl.ac.uk/sparql/
 *     Triplestore Status Page: https://snap.dighum.kcl.ac.uk/status/
 
+## HowTos
+
+* http://navet.ics.hawaii.edu/~casanova/VirtualBoxUbuntuHowTo.html
