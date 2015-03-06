@@ -30,4 +30,4 @@
 
 ### Install Django in your Ubuntu
 
-* ... (Appgets)
+* http://askubuntu.com/questions/271141/is-django-installed-by-default
