@@ -31,3 +31,11 @@
 ### Install Django in your Ubuntu
 
 * http://askubuntu.com/questions/271141/is-django-installed-by-default
+
+### Clone snapdata repo from Github
+
+* ...
+
+### Open SNAP Django files in Django
+
+* ...
