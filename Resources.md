@@ -25,6 +25,7 @@
 * Go to http://www.virtualbox.org/ and figure it out!
 
 ### Install Ubuntu on your vbox
+* http://www.tuaw.com/2009/09/07/how-to-set-up-ubuntu-linux-on-a-mac-its-easy-and-free/
 * http://www.wikihow.com/Install-Ubuntu-on-VirtualBox
 * http://navet.ics.hawaii.edu/~casanova/VirtualBoxUbuntuHowTo.html
 
@@ -43,3 +44,4 @@
 
 * https://docs.djangoproject.com/en/1.7/intro/tutorial01/ (follow the instructions for creating a new project). Name the project snap.
 * clone the [`sparqlquery`](https://github.com/SNAPminions/snapcode/tree/master/django/root/sparqlquery) directory into `snap`
+* Setup coming soon...
