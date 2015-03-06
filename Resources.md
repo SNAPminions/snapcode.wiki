@@ -20,5 +20,14 @@
 
 ## HowTos
 
+### Install Virtual Box
+
+* Go to http://www.virtualbox.org/ and figure it out!
+
+### Install Ubuntu on your vbox
 * http://www.wikihow.com/Install-Ubuntu-on-VirtualBox
 * http://navet.ics.hawaii.edu/~casanova/VirtualBoxUbuntuHowTo.html
+
+### Install Django in your Ubuntu
+
+* ... (Appgets)
