@@ -2,7 +2,7 @@
 
 ## Cookbook
 
-* 
+* https://docs.google.com/document/d/1tbOpBLnF0J5pnWSOhDWs9YzB0vFmXm-2w7yCnSIPgKQ/edit (Dev Version)
 
 ## Website Links
 
