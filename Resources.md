@@ -31,8 +31,10 @@
 
 In the VM
 * Default log in details:
+
     username: minion
     password: Pwede na?
+
 *  > ifconfig
 * Get inet address of eth0 - this is the url for the site. Going to this page in your browser should result in a web page
 * In a browser go to: http://<what-it-said-the-inet-number-was>/person/<number>
