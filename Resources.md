@@ -26,21 +26,18 @@
 1. Download and install VirtualBox
 2. Download (latest) Ubuntu iso and put it somewhere sensible
 3. In VirtualBox
-    a. Create new virtual machine (select Linux, Ubuntu64 options - then go with all the defaults)
-    b. Run the new VM - you should be prompted to select a drive option. Select the iso (wherever you put it)
-    c. Select the language of your choice and press return
-    d. Select 'Install Ubuntu Server'
-    e. Select language and keyboard as applicable
-    f. Set up account as prompted
-        Username: minion
-        Password: Pwede na?
-    g. Partition type: full disk
-    h. No proxy
-    i. Install OpenSSH and LAMP when given the option
-    j. set MySQL root password (part of LAMP setup)
-        Password: Pwede na?
-    k. complete installation
-    l. Select VM and open settings. In Network tab, change 'Attached to' option to "Bridged Adaptor"
++ Create new virtual machine (select Linux, Ubuntu64 options - then go with all the defaults)
++ Run the new VM - you should be prompted to select a drive option. Select the iso (wherever you put it)
++ Select the language of your choice and press return
++ Select 'Install Ubuntu Server'
++ Select language and keyboard as applicable
++ Set up account as prompted
++ Partition type: full disk
++ Do not set up a proxy for network access
++ Install OpenSSH and LAMP when given the option
++ set MySQL root password (part of LAMP setup)
++ complete installation
++ Select VM and open settings. In Network tab, change 'Attached to' option to "Bridged Adaptor"
 
 ##### Helpful Links
 
