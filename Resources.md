@@ -18,7 +18,22 @@
 *     SPARQL Public Endpoint: https://snap.dighum.kcl.ac.uk/sparql/
 *     Triplestore Status Page: https://snap.dighum.kcl.ac.uk/status/
 
-## HowTos
+# HowTos
+
+## Setting Up A Dev VM
+
+### The Short Version
+1. Download and install VirtualBox
+2. Download VM Iso from https://drive.google.com/file/d/0Bzn6JMdk_8E8ZHU4NmU4X3Racjg/view?usp=sharing  (NB. This file is 1.5Gb!)
+3. Either double-click on the file (VirtualBox should be the default program that it wants to open with) or in VirtualBox go to 'File' menu and select 'import appliance'
+4. It will do a (long) install, then it will try and run and then it will get upset because some of the settings will be slightly different from the machine that it was created on. Go for the default options it offers you as an alternative and it should work.
+5. The VM with everything setup should now be running
+
+In the VM
+*  > ifconfig
+* Get inet address of eth0 - this is the url for the site. Going to this page in your browser should result in a web page
+* In a browser go to: http://<what-it-said-the-inet-number-was>/person/<number>
+
 
 ### The Long Version
 #### The Basic VM
@@ -74,7 +89,7 @@ In VM:
         </Files>
         </Directory>
 *  > sudo service apache2 restart
-*  > ifcongig
+*  > ifconfig
         Get inet address of eth0 - this is the url for the site. Going to this page in your browser should result in a web page
 *  > sudo apt-get install 4store
 *  > mkdir -m 0777 /var/lib/4store 
@@ -93,7 +108,7 @@ In VM:
 *  > 4s-import snap -v -M http://viaf RDF/viaf/viaf*
 *  > 4s-httpd -p 9000 snap
 *  > sudo nano /etc/default/4store
-
+** In file:
       set default port to 9000
       set default knowledge base to "snap"
 
