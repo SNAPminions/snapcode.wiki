@@ -25,7 +25,7 @@
 
 1. Download and install VirtualBox
 2. Download (latest) Ubuntu iso and put it somewhere sensible
-3. In VirtualBox
+In VirtualBox:
 * Create new virtual machine (select Linux, Ubuntu64 options - then go with all the defaults)
 * Run the new VM - you should be prompted to select a drive option. Select the iso (wherever you put it)
 * Select the language of your choice and press return
