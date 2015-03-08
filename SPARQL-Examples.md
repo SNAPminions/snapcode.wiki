@@ -1,35 +1,26 @@
-
-Prefixes:
-
-PREFIX lawd: <http://lawd.info/ontology/>
-
-PREFIX prov: <http://www.w3.org/ns/prov#>
-
-PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
-
-PREFIX snap:  <http://onto.snapdrgn.net/snap#>
-
-PREFIX bibo:  <http://purl.org/ontology/bibo/>
-
-PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-
-PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
-
-PREFIX cnt:   <http://www.w3.org/2011/content#>
-
-PREFIX dct: <http://purl.org/dc/terms/>
+## Prefixes
+    PREFIX lawd: <http://lawd.info/ontology/>
+    PREFIX prov: <http://www.w3.org/ns/prov#>
+    PREFIX foaf:  <http://xmlns.com/foaf/0.1/>
+    PREFIX snap:  <http://onto.snapdrgn.net/snap#>
+    PREFIX bibo:  <http://purl.org/ontology/bibo/>
+    PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX cnt:   <http://www.w3.org/2011/content#>
+    PREFIX dct: <http://purl.org/dc/terms/>
 
  
-Queries:
+## Queries
 
-    Get list of Person IDs for given graph
+### Get list of Person IDs for given graph
 
     PREFIX lawd: <http://lawd.info/ontology/>
 
     SELECT ?id WHERE {GRAPH <graph> {
      ?id a lawd:Person }
     }
-    Get original project ID given derived SNAP ID (NB. Need a version that gets the most recent Snap ID, not just the first one - although if the merged records are stacking this may be less of an issue)
+
+### Get original project ID given derived SNAP ID (NB. Need a version that gets the most recent Snap ID, not just the first one - although if the merged records are stacking this may be less of an issue)
 
     PREFIX prov: <http://www.w3.org/ns/prov#>
 
@@ -43,14 +34,16 @@ Queries:
     SELECT DISTINCT ?id {
      ?id prov:DerivedFrom < original_uri >
     }
-    Get replaced SNAP ID
+
+### Get replaced SNAP ID
 
     PREFIX dc: <http://purl.org/dc/terms/>
 
     SELECT DISTINCT ?id {
     <snap_id> dc:replaces ?id
     }
-    Get information related to original URI
+
+### Get information related to original URI
 
     SELECT DISTINCT ?s ?p ?o
     WHERE {
@@ -58,8 +51,9 @@ Queries:
     UNION
     {?s ?p < original_uri >}
     }
-    General additonal information
-        outgoing relationship:
+
+### General additonal information
+#### outgoing relationship:
 
         PREFIX snap:  <http://onto.snapdrgn.net/snap#>
         PREFIX cnt:   <http://www.w3.org/2011/content#>
@@ -77,7 +71,7 @@ Queries:
         FILTER(STRSTARTS(STR(?type), "http://onto.snapdrgn.net/snap#") || STRSTARTS(STR(?type), "http://lawd.info/ontology/"))
         } 
 
-        incoming relationship:
+#### incoming relationship:
 
         PREFIX snap:  <http://onto.snapdrgn.net/snap#>
         PREFIX cnt:   <http://www.w3.org/2011/content#>
@@ -93,8 +87,10 @@ Queries:
         OPTIONAL { ?x snap:bond-with ?rel } .
         FILTER(STRSTARTS(STR(?type), "http://onto.snapdrgn.net/snap#") || STRSTARTS(STR(?type), "http://lawd.info/ontology/"))
         }
-    Get Bond information (NB. should be able to get rid of cnt:chars option after next ingest as that is being depricated in favour of rdfs:label)
-        has-bond:
+
+### Get Bond information (NB. should be able to get rid of cnt:chars option after next ingest as that is being depricated in favour of rdfs:label)
+
+#### has-bond:
 
         PREFIX snap:  <http://onto.snapdrgn.net/snap#>
         PREFIX cnt:   <http://www.w3.org/2011/content#>
@@ -108,7 +104,8 @@ Queries:
         OPTIONAL { ?bond snap:bond-with ?rel } .
         FILTER(STRSTARTS(STR(?bond_type), "http://onto.snapdrgn.net/snap#"))
         }
-        bond-with:
+
+#### bond-with:
 
         PREFIX snap:  <http://onto.snapdrgn.net/snap#>
         PREFIX cnt:   <http://www.w3.org/2011/content#>
@@ -123,7 +120,7 @@ Queries:
         FILTER(STRSTARTS(STR(?bond_type), "http://onto.snapdrgn.net/snap#"))
         }
 
-        e.g.
+e.g.
 
         PREFIX snap:  <http://onto.snapdrgn.net/snap#>
         PREFIX cnt:   <http://www.w3.org/2011/content#>
@@ -138,6 +135,7 @@ Queries:
         FILTER(STRSTARTS(STR(?bond_type), "http://onto.snapdrgn.net/snap#"))
         }
 
+
         PREFIX snap:  <http://onto.snapdrgn.net/snap#>
         PREFIX cnt:   <http://www.w3.org/2011/content#>
         PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
@@ -150,8 +148,10 @@ Queries:
         OPTIONAL { ?rel snap:has-bond ?bond } .
         FILTER(STRSTARTS(STR(?bond_type), "http://onto.snapdrgn.net/snap#"))
         }
-    Get Place information
-    Get Name information
+
+### Get Place information
+
+### Get Name information
 
     PREFIX lawd: <http://lawd.info/ontology/>
 
@@ -159,18 +159,20 @@ Queries:
      < original_uri > lawd:hasName [ lawd:primaryForm ?name ].
     }
 
-    e.g. 
+e.g. 
 
     PREFIX lawd: <http://lawd.info/ontology/>
 
     SELECT DISTINCT ?name {
      <http://www.lgpn.ox.ac.uk/id/V1-23070> lawd:hasName [ lawd:primaryForm ?name ].
     }
-    Get Attestation information
-    Filters
-        All persons with citation X
-        All persons associated with place X
-        All persons with name X
-        date? (don't think sparql can deal with the date ranges)
-        All persons with occupation X
+
+### Get Attestation information
+
+#### Filters
+* All persons with citation X
+* All persons associated with place X
+* All persons with name X
+* date? (don't think sparql can deal with the date ranges)
+* All persons with occupation X
 
