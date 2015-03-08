@@ -1,1 +1,0 @@
-Link to the Cookbook: http://bit.ly/SNAPcookbook
