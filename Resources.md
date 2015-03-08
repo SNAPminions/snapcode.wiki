@@ -1,6 +1,5 @@
 # Links
-
-
+* [Useful Links](https://github.com/SNAPminions/snapcode/wiki/Links)
 
 # HowTos
 
