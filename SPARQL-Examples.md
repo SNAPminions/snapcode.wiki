@@ -20,12 +20,13 @@
      ?id a lawd:Person }
     }
 
-### Get original project ID given derived SNAP ID (NB. Need a version that gets the most recent Snap ID, not just the first one - although if the merged records are stacking this may be less of an issue)
+### Get original project ID given derived SNAP ID 
+(NB. Need a version that gets the most recent Snap ID, not just the first one - although if the merged records are stacking this may be less of an issue)
 
     PREFIX prov: <http://www.w3.org/ns/prov#>
 
     SELECT DISTINCT ?id {
-     < snap_id > prov:DerivedFrom ?id
+     < snap_id > prov:wasDerivedFrom ?id
     }
     Get SNAP ID from original project ID
 
@@ -88,7 +89,8 @@
         FILTER(STRSTARTS(STR(?type), "http://onto.snapdrgn.net/snap#") || STRSTARTS(STR(?type), "http://lawd.info/ontology/"))
         }
 
-### Get Bond information (NB. should be able to get rid of cnt:chars option after next ingest as that is being depricated in favour of rdfs:label)
+### Get Bond information 
+(NB. should be able to get rid of cnt:chars option after next ingest as that is being depricated in favour of rdfs:label)
 
 #### has-bond:
 
