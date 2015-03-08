@@ -33,7 +33,7 @@
     PREFIX prov: <http://www.w3.org/ns/prov#>
 
     SELECT DISTINCT ?id {
-     ?id prov:DerivedFrom < original_uri >
+     ?id prov:wasDerivedFrom < original_uri >
     }
 
 ### Get replaced SNAP ID
