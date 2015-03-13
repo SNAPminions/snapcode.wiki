@@ -18,6 +18,10 @@ Command Line: http://www.pixelbeat.org/cmdline.html
 
 GIT Commands: https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
 
+When you change a django page you need to run the following command for it to be loaded:
+
+> sudo apachectl graceful
+
 # HowTos
 
 ## Setting Up A Dev VM
