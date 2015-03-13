@@ -1,6 +1,16 @@
 # Links
 * [Useful Links](https://github.com/SNAPminions/snapcode/wiki/Links)
 
+# On Virtual Marchine
+
+Webfiles:
+/home/minion/snapcode
+
+# Useful Commands
+
+Command Line: http://www.pixelbeat.org/cmdline.html
+GIT Commands: https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
+
 # HowTos
 
 ## Setting Up A Dev VM
