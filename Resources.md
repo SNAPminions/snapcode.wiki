@@ -4,10 +4,13 @@
 # On Virtual Marchine
 
 Webfiles:
-/home/minion/snapcode
+* /home/minion/snapcode (Git Checkout)
+* Main python file for person page: /home/minion/snapcode/django/root/sparqlquery/views.py
+* Main template file for person page: /home/minion/snapcode/django/root/sparqlquery/templates/person.html
+
 
 RDF Files: 
-/home/minion/snapdata
+* /home/minion/snapdata
 
 # Useful Commands
 
