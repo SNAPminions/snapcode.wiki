@@ -5,6 +5,7 @@
 
 Webfiles:
 /home/minion/snapcode
+
 RDF Files: 
 /home/minion/snapdata
 
