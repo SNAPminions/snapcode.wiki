@@ -16,3 +16,7 @@
 *     SPARQL Query Test page: https://snap.dighum.kcl.ac.uk/query/
 *     SPARQL Public Endpoint: https://snap.dighum.kcl.ac.uk/sparql/
 *     Triplestore Status Page: https://snap.dighum.kcl.ac.uk/status/
+
+## Other prosopographies
+
+* https://wiki.digitalclassicist.org/Greco-Roman_Prosopographies
