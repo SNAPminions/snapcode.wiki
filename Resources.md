@@ -50,6 +50,7 @@ password: Pwede na?
 * Add the following lines at the bottom of the file:
 
     `auto eth1`
+
     `iface eth1 inet dhap`
 
 * Close and save the file
