@@ -40,9 +40,20 @@ username: minion
 
 password: Pwede na?
 
+[THIS DOESN"T WORK ON THE KCL NETWORK]
 *  > ifconfig
 * Get inet address of eth0 - this is the url for the site. Going to this page in your browser should result in a web page
 * In a browser go to: http://[what-it-said-the-inet-number-was]/person/[number]
+
+[FOR THE KCL NETWORK]
+* Close the VM
+* In VirtualBox open the settings for the VM
+* Under the Network tab:
+** Change Adaptor 1 to NAT
+** Enable the second adaptor and make it Host Only Adaptor
+* Start the VM
+*  > ifconfig
+* Get inet address of eth1 - this is the url for the site. Going to this page in your browser should result in a web page
 
 
 ### The Long Version
