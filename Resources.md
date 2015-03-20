@@ -51,8 +51,8 @@ password: Pwede na?
 * Under the Network tab there need to be a NAT Network as well as the host-only network - if they aren't there then you need to create one.
 * In VirtualBox open the settings for the VM
 * Under the Network tab:
-** Change Adaptor 1 to NAT
-** Enable the second adaptor and make it Host Only Adaptor
+* Change Adaptor 1 to NAT
+* Enable the second adaptor and make it Host Only Adaptor
 * Start the VM
 *  > ifconfig
 * Get inet address of eth1 - this is the url for the site. Going to this page in your browser should result in a web page
