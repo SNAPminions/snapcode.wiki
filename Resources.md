@@ -46,9 +46,14 @@ password: Pwede na?
 * In a browser go to: http://[what-it-said-the-inet-number-was]/person/[number]
 
 [FOR THE KCL NETWORK]
-* Close the VM
-* In the VirtualBox main menu go to preferences
-* Under the Network tab there need to be a NAT Network as well as the host-only network - if they aren't there then you need to create one.
+* > sudo nano /etc/network/interfaces
+* Add the following lines at the bottom of the file:
+
+auto eth1
+iface eth1 inet dhap
+
+* Close and save the file
+* Turn off the VM
 * In VirtualBox open the settings for the VM
 * Under the Network tab:
 * Change Adaptor 1 to NAT
