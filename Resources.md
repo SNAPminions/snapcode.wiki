@@ -49,8 +49,8 @@ password: Pwede na?
 * > sudo nano /etc/network/interfaces
 * Add the following lines at the bottom of the file:
 
-    auto eth1
-    iface eth1 inet dhap
+`auto eth1
+`iface eth1 inet dhap
 
 * Close and save the file
 * Turn off the VM
