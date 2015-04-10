@@ -45,7 +45,7 @@
     <snap_id> dc:replaces ?id
     }
 
-### Find SNAP uri (direct or replaced) from original URI
+### Find canonical SNAP uri (direct or replaced) from original URI
 
     PREFIX prov: <http://www.w3.org/ns/prov#>
     PREFIX dc: <http://purl.org/dc/terms/>
