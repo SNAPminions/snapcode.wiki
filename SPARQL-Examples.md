@@ -28,7 +28,8 @@
     SELECT DISTINCT ?id {
      < snap_id > prov:wasDerivedFrom ?id
     }
-    Get SNAP ID from original project ID
+
+### Get SNAP ID from original project ID
 
     PREFIX prov: <http://www.w3.org/ns/prov#>
 
