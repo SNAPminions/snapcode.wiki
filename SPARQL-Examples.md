@@ -45,6 +45,19 @@
     <snap_id> dc:replaces ?id
     }
 
+### Find SNAP uri (direct or replaced) from original URI
+
+    PREFIX prov: <http://www.w3.org/ns/prov#>
+    PREFIX dc: <http://purl.org/dc/terms/>
+    SELECT DISTINCT ?snap2
+    WHERE {
+    {?snap2 dc:replaces ?snap1 .
+    ?snap1 prov:DerivedFrom <http://www.lgpn.ox.ac.uk/id/V4-18886>}
+    UNION
+    { ?snap2 prov:DerivedFrom <http://www.lgpn.ox.ac.uk/id/V4-18886>
+    MINUS { ?s dc:replaces ?snap2 } }
+    }
+
 ### Get information related to original URI
 
     SELECT DISTINCT ?s ?p ?o
