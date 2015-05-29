@@ -12,6 +12,10 @@
  
 ## Queries
 
+### Direct Query to Endpoint outputing in JSON
+
+https://snap.dighum.kcl.ac.uk/sparql/?query=PREFIX%20lawd:%20%3Chttp://lawd.info/ontology/%3E%20SELECT%20?id%20WHERE%20{GRAPH%20%3Chttp://PIR%3E%20{?id%20a%20lawd:Person}}&output=json
+
 ### Get list of Person IDs for given graph
 
     PREFIX lawd: <http://lawd.info/ontology/>
