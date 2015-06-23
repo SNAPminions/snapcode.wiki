@@ -1,7 +1,7 @@
 # Links
 * [Useful Links](https://github.com/SNAPminions/snapcode/wiki/Links)
 
-# On Virtual Marchine
+# On Virtual Machine
 
 Webfiles:
 * /home/minion/snapcode (Git Checkout)
