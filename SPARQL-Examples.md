@@ -190,9 +190,21 @@ e.g.
 ### Get Attestation information
 
 #### Filters
-* All persons with citation X
-* All persons associated with place X
-* All persons with name X
-* date? (don't think sparql can deal with the date ranges)
-* All persons with occupation X
+##### All persons with citation X
+
+##### All persons associated with place X
+
+    PREFIX snap:  <http://onto.snapdrgn.net/snap#>
+    
+    SELECT * WHERE {
+     ?associatedPlace snap:associatedPlace <http://pleiades.stoa.org/places/589796>
+    } LIMIT 10
+
+
+##### All persons with name X
+##### date?
+
+(don't think sparql can deal with the date ranges)
+
+##### All persons with occupation X
 
